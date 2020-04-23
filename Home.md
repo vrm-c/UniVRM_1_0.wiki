@@ -1,5 +1,5 @@
-* 0.X系であった機能が無くなっている場合はissueで報告して頂けると助かります
-* このリポジトリではVRM1.0のEditor&Runtime用のCoreライブラリだけが入る予定です、その他のUtilityに関しては別のリポジトリで管理するようにします
+* 0.X系であった機能が無くなっている場合はissueで報告していただければ対応いたします
+* `UniVRM_1_0` ではVRM-1.0のEditor&Runtime用のCoreライブラリだけが入る予定です。その他のサンプルなどを [UniVRMUtlity](https://github.com/vrm-c/UniVRMUtility) に実装しています。
 
 ## 構成
 
@@ -39,38 +39,42 @@ UnityBuilder               VRMBuilder
 #### File IO
 - [x] spec1.0形式のRuntime&Editorエクスポート
 - [x] spec1.0形式のRuntime&Editorインポート
-- [ ] spec0.XのImport
+- [x] spec0.XのImport
 - [x] Editorインポート時はScriptedImporterを使用する
-- [X] Export時に強制で正規化をかける
+- [x] Export時に強制で正規化をかける
 - [ ] TPoseになっているかチェックする機能 
 #### Material
-- [X] MToonMaterialのインポート、エクスポート
-- [X] UnlitMaterialのインポート、エクスポート
-- [ ] PbrMaterialのインポート、エクスポート
-- [X] ColorPropertyをLinearに統一
-- [X] MapTextureをLinearて取り扱うように修正
+- [x] MToonMaterialのインポート、エクスポート
+- [x] UnlitMaterialのインポート、エクスポート
+- [x] PbrMaterialのインポート、エクスポート
+- [x] ColorPropertyをLinearに統一
+- [x] MapTextureをLinearて取り扱うように修正
 - [ ] jpegテクスチャ対応
 - [ ] 入出力テストの追加
 ### BlendShape
-- [X] Blink, LookAt, Mouthの排他設定を追加
-- [X] LookAtの対象はHead決め打ちに変更
-- [X] LookAtの座標系を右手系で出力するように修正
+- [x] Blink, LookAt, Mouthの排他設定を追加
+- [x] LookAtの対象はHead決め打ちに変更
+- [x] LookAtの座標系を右手系で出力するように修正
 - [ ] MaterialBindの仕様を整理する
-- [ ] FirstParsonのMesh指定をNodeIndexに変更する
-- [ ] BlendShapeBindの指定をNodeIndexに変更する
+- [x] FirstParsonのMesh指定をNodeIndexに変更する
+- [x] BlendShapeBindの指定をNodeIndexに変更する
 ### SpringBone
-- [X] 座標系を右手系で出力するように修正
-- [ ] SpringBoneにカプセルコライダを追加する
-- [ ] 単独の拡張に移動させる(VRMC_springBone)
+- [x] 座標系を右手系で出力するように修正
+- [x] SpringBoneにカプセルコライダを追加する
+- [x] 単独の拡張に移動させる(VRMC_springBone)
+
 ### Constraint
 - [ ] Constraintの追加
+
 ### Schema 
 - [ ] metaの内容変更に対応する
+
 ### Gltf拡張対応
 - [X] KHR_materials_unlit
 - [ ] KHR_texture_transform
 - [ ] KHR_materials_pbrSpecularGlossiness
 - [ ] MSFT_lod
 - [ ] KHR_compressed_texture_transmission?
+
 ### Other
 - [ ] IL2CPPのサポート、AOTの動作確認
