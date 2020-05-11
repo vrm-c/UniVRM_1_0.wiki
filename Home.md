@@ -1,6 +1,6 @@
-* 0.X系であった機能が無くなっている場合はissueで報告していただければ対応いたします
+* 0.X系であった機能が無くなっている場合はissueで報告していただければ対応いたします。
 * `UniVRM_1_0` ではVRM-1.0のEditor&Runtime用のCoreライブラリだけが入る予定です。その他のサンプルなどを [UniVRMUtlity](https://github.com/vrm-c/UniVRMUtility) に実装しています。
-* `UniVRM_1_0` のドキュメントは http://localhost:1313/dev/univrm-1.xx/ で作業中です。
+* `UniVRM_1_0` のドキュメントは https://vrm.dev/dev/univrm-1.xx/ で作業中です。
 
 # 実装状況
 ## File IO
